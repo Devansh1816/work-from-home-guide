@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Work From Home Career Guide</title>
+<meta name="claude:search" content="Sales page for a Hindi-English digital guide with 27 genuine work-from-home career options, 4 templates and a 30-day action plan for homemakers, students and women restarting careers. Includes an interactive quiz, FAQ and a buy button.">
+<meta name="description" content="27 genuine work-from-home options, 4 templates and a 30-day plan. For homemakers, students and women restarting careers.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>">
+<style>
+  :root {
+    --cream: #fbf6ec;
+    --paper: #ffffff;
+    --forest: #0f2a20;
+    --forest2: #173d2e;
+    --green: #2f7a58;
+    --gold: #e9a73b;
+    --ink: #1c2622;
+    --muted: #5b6a62;
+    --line: #ebe3d2;
+    --soft: #eef6f1;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+  body {
+    margin: 0; background: var(--cream); color: var(--ink);
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Noto Sans Devanagari", sans-serif;
+    font-size: 17px; line-height: 1.6; padding-bottom: 84px;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 64px 0; }
+  h1, h2, h3 { line-height: 1.22; margin: 0 0 12px; letter-spacing: -.01em; }
+  h1 { font-size: clamp(32px, 6.4vw, 54px); }
+  h2 { font-size: clamp(26px, 4.6vw, 38px); }
+  h3 { font-size: 19px; }
+  p { margin: 0 0 14px; }
+  .eyebrow { display: inline-block; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--green); font-weight: 700; margin-bottom: 12px; }
+  .sub { color: var(--muted); font-size: 18px; max-width: 640px; }
+  .center { text-align: center; }
+  .center .sub { margin-left: auto; margin-right: auto; }
+
+  .btn {
+    display: inline-block; background: var(--gold); color: var(--forest); text-decoration: none;
+    padding: 16px 28px; border-radius: 12px; font-weight: 700; font-size: 17px;
+    box-shadow: 0 8px 24px rgba(233,167,59,.35); transition: transform .15s;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn.ghost { background: transparent; color: #fff; box-shadow: none; border: 1.5px solid rgba(255,255,255,.35); }
+
+  /* HERO */
+  .hero {
+    background: radial-gradient(1200px 500px at 85% -10%, #2c6b50 0%, transparent 60%), linear-gradient(160deg, var(--forest), var(--forest2));
+    color: #f4f7f3; padding: 72px 0 88px;
+  }
+  .hero .eyebrow { color: var(--gold); }
+  .hero .sub { color: #c9d9cf; }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: center; }
+  .hero-cta { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .trust { margin-top: 18px; font-size: 14px; color: #a9c2b4; }
+  .cover {
+    position: relative; aspect-ratio: 3/4; max-width: 320px; margin: 0 auto; border-radius: 6px 18px 18px 6px;
+    background: linear-gradient(150deg, #e9a73b 0%, #d4822a 55%, #a85d1c 100%);
+    box-shadow: 0 30px 60px rgba(0,0,0,.45), inset 10px 0 18px -10px rgba(0,0,0,.35);
+    padding: 28px 24px; color: #2a1d08; display: flex; flex-direction: column; justify-content: space-between;
+    transform: rotate(-3deg);
+  }
+  .cover small { font-weight: 700; letter-spacing: .18em; text-transform: uppercase; font-size: 11px; }
+  .cover h4 { font-family: Georgia, serif; font-size: 30px; line-height: 1.1; margin: 0; }
+  .cover .num { font-family: Georgia, serif; font-size: 64px; font-weight: 700; line-height: 1; }
+  .cover .foot { font-size: 12px; font-weight: 600; opacity: .85; }
+  .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 34px; max-width: 520px; }
+  .hero-stats div { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 14px; padding: 14px 10px; text-align: center; }
+  .hero-stats b { display: block; font-size: 26px; color: var(--gold); line-height: 1.1; }
+  .hero-stats span { font-size: 12.5px; color: #c9d9cf; }
+
+  /* Problem */
+  .pains { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 28px; }
+  .pain { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 22px; display: flex; gap: 14px; }
+  .pain .ic { font-size: 26px; line-height: 1; }
+  .pain p { margin: 0; color: var(--muted); }
+
+  /* Quiz */
+  .quiz { background: var(--paper); border: 1px solid var(--line); border-radius: 22px; padding: 28px; margin-top: 28px; box-shadow: 0 20px 40px -24px rgba(15,42,32,.25); }
+  .q { margin-bottom: 22px; }
+  .q-label { font-weight: 700; margin-bottom: 10px; font-size: 16px; }
+  .opts { display: flex; flex-wrap: wrap; gap: 8px; }
+  .opt {
+    border: 1.5px solid var(--line); background: #fff; color: var(--ink); padding: 9px 14px; border-radius: 999px;
+    font: inherit; font-size: 15px; cursor: pointer; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--green); }
+  .opt[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: #fff; }
+  .result { background: var(--soft); border-radius: 16px; padding: 20px; margin-top: 6px; }
+  .result h3 { color: var(--forest); }
+  .result ul { margin: 8px 0 0; padding-left: 20px; }
+  .result li { margin-bottom: 4px; }
+
+  /* Categories */
+  .cats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 28px; }
+  .cat { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+  .cat .head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+  .cat .head span.i { font-size: 26px; }
+  .cat h3 { margin: 0; font-size: 18px; }
+  .cat .count { font-size: 13px; color: var(--green); font-weight: 700; }
+  .cat ul { list-style: none; padding: 0; margin: 10px 0 0; }
+  .cat li { padding: 8px 0; border-top: 1px dashed var(--line); font-size: 15px; color: var(--muted); }
+  .cat li b { color: var(--ink); }
+
+  /* Compare */
+  table { width: 100%; border-collapse: collapse; margin-top: 24px; background: var(--paper); border-radius: 16px; overflow: hidden; border: 1px solid var(--line); }
+  th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--line); font-size: 15px; }
+  th { background: var(--soft); color: var(--forest); }
+  td:first-child { font-weight: 600; }
+  .yes { color: var(--green); font-weight: 700; }
+  .no { color: #b25b3c; font-weight: 700; }
+  .table-wrap { overflow-x: auto; }
+
+  /* Plan */
+  .timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 28px; }
+  .wk { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 20px; position: relative; }
+  .wk .n { width: 38px; height: 38px; border-radius: 50%; background: var(--forest); color: var(--gold); display: flex; align-items: center; justify-content: center; font-weight: 800; margin-bottom: 12px; }
+  .wk p { font-size: 15px; color: var(--muted); margin: 0; }
+
+  /* Who */
+  .who { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 28px; }
+  .box { border-radius: 18px; padding: 24px; }
+  .box.yes-box { background: var(--soft); }
+  .box.no-box { background: #fbeee8; }
+  .box ul { list-style: none; padding: 0; margin: 10px 0 0; }
+  .box li { padding: 7px 0 7px 28px; position: relative; font-size: 15.5px; }
+  .box.yes-box li::before { content: "✓"; position: absolute; left: 0; color: var(--green); font-weight: 800; }
+  .box.no-box li::before { content: "✕"; position: absolute; left: 0; color: #b25b3c; font-weight: 800; }
+
+  /* Red flags */
+  .flags { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 26px; }
+  .flag { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; font-size: 15px; color: var(--muted); }
+  .flag b { color: var(--ink); display: block; margin-bottom: 4px; }
+
+  /* Price */
+  .price-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: stretch; }
+  .price-card {
+    background: linear-gradient(170deg, var(--forest), var(--forest2)); color: #f4f7f3; border-radius: 24px; padding: 34px 28px;
+    box-shadow: 0 30px 60px -30px rgba(15,42,32,.6);
+  }
+  .price-card .eyebrow { color: var(--gold); }
+  .price { font-size: 58px; font-weight: 800; color: #fff; line-height: 1; margin: 10px 0 4px; }
+  .price small { font-size: 16px; color: #bcd3c6; font-weight: 500; }
+  .price-card ul { list-style: none; padding: 0; margin: 20px 0 24px; }
+  .price-card li { padding: 7px 0 7px 26px; position: relative; color: #e4eee8; font-size: 15.5px; }
+  .price-card li::before { content: "✓"; position: absolute; left: 0; color: var(--gold); font-weight: 800; }
+  .price-card .btn { width: 100%; text-align: center; }
+  .guarantee { background: var(--paper); border: 1px solid var(--line); border-radius: 24px; padding: 30px 26px; }
+  .guarantee .shield { font-size: 34px; }
+  .guarantee p { color: var(--muted); }
+
+  /* FAQ */
+  details { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin-bottom: 10px; }
+  summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--green); font-size: 22px; line-height: 1; }
+  details[open] summary::after { content: "−"; }
+  details p { margin: 12px 0 0; color: var(--muted); }
+  a { color: var(--green); }
+
+  .warn { background: #fff7e6; border: 1px solid #f1d9a4; border-radius: 16px; padding: 18px 20px; font-size: 15px; color: #6b5626; }
+
+  footer { background: var(--forest); color: #a9c2b4; padding: 36px 0 110px; font-size: 14px; }
+  footer a { color: var(--gold); }
+
+  /* Sticky buy bar */
+  .sticky {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+    background: rgba(15,42,32,.96); backdrop-filter: blur(8px);
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; color: #fff;
+  }
+  .sticky b { font-size: 20px; color: var(--gold); }
+  .sticky span { font-size: 13px; color: #bcd3c6; }
+  .sticky .btn { padding: 12px 20px; font-size: 15px; box-shadow: none; }
+
+  @media (max-width: 760px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .cover { max-width: 260px; }
+    .pains, .who, .flags, .cats, .price-wrap { grid-template-columns: 1fr; }
+    .timeline { grid-template-columns: 1fr 1fr; }
+    section { padding: 48px 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Digital guide · 25 pages · Hindi-English</span>
+        <h1>Ghar baithe kaam dhundhna ab andaaza nahi, ek plan hai.</h1>
+        <p class="sub">27 genuine remote career options, 4 ready-to-use templates aur ek 30-din ka action plan. Homemakers, students aur career break ke baad wapas aane wali women ke liye.</p>
+        <div class="hero-cta">
+          <a href="#price" class="btn">Guide lein · ₹149</a>
+          <a href="#quiz" class="btn ghost">Pehle quiz lo</a>
+        </div>
+        <p class="trust">Koi guaranteed income nahi. Sirf saaf, honest aur practical steps. Instant PDF download.</p>
+      </div>
+      <div>
+        <div class="cover" aria-hidden="true">
+          <small>Digital edition</small>
+          <div>
+            <div class="num">27</div>
+            <h4>Work From Home Career Guide</h4>
+          </div>
+          <div class="foot">27 options · 4 templates · 30-din plan</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div><b>27</b><span>remote options</span></div>
+      <div><b>4</b><span>copy-ready templates</span></div>
+      <div><b>30</b><span>din ka plan</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- PROBLEM -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Kya aapke saath ye hota hai?</span>
+    <h2>Shuruaat sabse mushkil hissa hai</h2>
+    <p class="sub">Bahut se log ghar se kaam karna chahte hain, lekin ek saaf raasta nahi milta.</p>
+    <div class="pains">
+      <div class="pain"><div class="ic">📱</div><p>Social media par "ghar baithe kamao" wale videos dekhte ho, lekin zyadatar sirf course bechte hain, method nahi batate.</p></div>
+      <div class="pain"><div class="ic">🧭</div><p>Skills aur thoda time hai, par samajh nahi aata ki kaunsa kaam aapki zindagi mein fit hoga.</p></div>
+      <div class="pain"><div class="ic">⚠️</div><p>Fake jobs aur "registration fee" wali scams ke darr se aap ruk jaate ho.</p></div>
+      <div class="pain"><div class="ic">🔖</div><p>Bahut saari ideas save kar lete ho, par kabhi shuru nahi karte.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz" style="padding-top:0;">
+  <div class="wrap">
+    <span class="eyebrow">Interactive</span>
+    <h2>Aapke liye kaunsa kaam sahi hai?</h2>
+    <p class="sub">3 sawaal ka jawab do, aur turant dekho ki kaunse options aapke liye best ho sakte hain.</p>
+    <div class="quiz">
+      <div class="q">
+        <div class="q-label">1. Roz kitna time de sakte ho?</div>
+        <div class="opts" data-q="time">
+          <button class="opt" data-v="low" aria-pressed="false">30 min</button>
+          <button class="opt" data-v="mid" aria-pressed="false">1–2 ghante</button>
+          <button class="opt" data-v="high" aria-pressed="false">2+ ghante</button>
+        </div>
+      </div>
+      <div class="q">
+        <div class="q-label">2. Aapki sabse achhi cheez kya hai?</div>
+        <div class="opts" data-q="strength">
+          <button class="opt" data-v="write" aria-pressed="false">Likhna aur bolna</button>
+          <button class="opt" data-v="organise" aria-pressed="false">Organise karna</button>
+          <button class="opt" data-v="create" aria-pressed="false">Design aur video</button>
+          <button class="opt" data-v="tech" aria-pressed="false">Numbers aur tech</button>
+        </div>
+      </div>
+      <div class="q">
+        <div class="q-label">3. Shuruaat mein paise lagane ki tayyari?</div>
+        <div class="opts" data-q="budget">
+          <button class="opt" data-v="zero" aria-pressed="false">Sirf free tools</button>
+          <button class="opt" data-v="some" aria-pressed="false">Kuch hazaar tak</button>
+        </div>
+      </div>
+      <div class="result" id="result" aria-live="polite">
+        <h3>Jawab chuno, suggestion yahan dikhega.</h3>
+        <p class="small" style="color:var(--muted);margin:0;">Ye sirf ek shuruaati direction hai. Poori list guide mein hai.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INSIDE -->
+<section>
+  <div class="wrap center">
+    <span class="eyebrow">Andar kya hai</span>
+    <h2>27 opportunities, 6 categories</h2>
+    <p class="sub">Har option ke saath batata hai ki kaam kya hai, kaunse skills chahiye, kahan se shuru karein aur kahan se client dhundhein.</p>
+  </div>
+  <div class="wrap">
+    <div class="cats">
+      <div class="cat">
+        <div class="head"><span class="i">✍️</span><div><h3>Writing & Language</h3><span class="count">Teen options</span></div></div>
+        <ul>
+          <li><b>Content writing</b>: blog aur website ke liye lekhan</li>
+          <li><b>Copywriting</b>: ads aur sales pages ke liye persuasive text</li>
+          <li><b>Proofreading</b>: documents aur ebooks ki editing</li>
+        </ul>
+      </div>
+      <div class="cat">
+        <div class="head"><span class="i">🗣️</span><div><h3>Language & Learning</h3><span class="count">Teen options</span></div></div>
+        <ul>
+          <li><b>Transcription</b>: audio aur video ko text mein badalna</li>
+          <li><b>Translation</b>: Hindi aur English ke beech</li>
+          <li><b>Online tutoring</b>: live classes</li>
+        </ul>
+      </div>
+      <div class="cat">
+        <div class="head"><span class="i">🗂️</span><div><h3>Admin & Business Support</h3><span class="count">Chaar options</span></div></div>
+        <ul>
+          <li><b>Virtual assistant</b>: email, scheduling, research</li>
+          <li><b>Customer support</b>: chat aur email se</li>
+          <li><b>Data entry</b>: aur data cleaning</li>
+          <li><b>Bookkeeping assistant</b>: aur research assistant</li>
+        </ul>
+      </div>
+      <div class="cat">
+        <div class="head"><span class="i">📣</span><div><h3>Digital Marketing & Design</h3><span class="count">Chaar options</span></div></div>
+        <ul>
+          <li><b>Social media management</b></li>
+          <li><b>Canva design</b></li>
+          <li><b>SEO assistant</b></li>
+          <li><b>Email marketing aur Pinterest management</b></li>
+        </ul>
+      </div>
+      <div class="cat">
+        <div class="head"><span class="i">🎬</span><div><h3>Creator Economy</h3><span class="count">Chaar options</span></div></div>
+        <ul>
+          <li><b>UGC creator</b>: product content banana</li>
+          <li><b>Short-form video editing</b>: Reels aur Shorts</li>
+          <li><b>Blogging, podcast aur newsletter</b></li>
+          <li><b>Digital products</b>: templates aur planners bechna</li>
+        </ul>
+      </div>
+      <div class="cat">
+        <div class="head"><span class="i">🤖</span><div><h3>AI-Powered Services</h3><span class="count">Teen options</span></div></div>
+        <ul>
+          <li><b>AI content support</b>: AI ke saath, human judgement ke saath</li>
+          <li><b>AI design aur presentation</b></li>
+          <li><b>AI workflow aur automation</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section style="padding-top:0;">
+  <div class="wrap">
+    <span class="eyebrow">Farak kya hai</span>
+    <h2>Free videos aur is guide mein kya alag hai?</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th></th><th>Random videos</th><th>Ye guide</th></tr></thead>
+        <tbody>
+          <tr><td>Kitne options dikhate hain</td><td>Aksar ek hi method</td><td><span class="yes">27, ek jagah</span></td></tr>
+          <tr><td>Shuruaat ka plan</td><td>Nahi milta</td><td><span class="yes">30 din, week-by-week</span></td></tr>
+          <tr><td>Ready templates</td><td>Nahi</td><td><span class="yes">4 copy-ready templates</span></td></tr>
+          <tr><td>Scam se bachne ki guide</td><td>Aksar nahi</td><td><span class="yes">Haan, checklist ke saath</span></td></tr>
+          <tr><td>Guaranteed income ka wada</td><td>Aksar haan</td><td><span class="no">Nahi, saaf likha hai</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- PLAN -->
+<section style="padding-top:0;">
+  <div class="wrap center">
+    <span class="eyebrow">30-din ka plan</span>
+    <h2>Padhna nahi, shuru karna</h2>
+    <p class="sub">1–2 ghante roz. Har hafte ek clear kaam.</p>
+  </div>
+  <div class="wrap">
+    <div class="timeline">
+      <div class="wk"><div class="n">1</div><h3>Chuno aur seekho</h3><p>Ek primary skill chuno, free course shuru karo.</p></div>
+      <div class="wk"><div class="n">2</div><h3>Pehla sample</h3><p>LinkedIn set karo aur ek practice kaam banao.</p></div>
+      <div class="wk"><div class="n">3</div><h3>Samples aur portfolio</h3><p>Teen samples ko ek jagah organise karo.</p></div>
+      <div class="wk"><div class="n">4</div><h3>Rozana 5 messages</h3><p>Tailored messages bhejo, follow-up karo, review karo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO -->
+<section style="padding-top:0;">
+  <div class="wrap center">
+    <span class="eyebrow">Kiske liye hai</span>
+    <h2>Ye guide kiske liye hai, aur kiske liye nahi</h2>
+  </div>
+  <div class="wrap">
+    <div class="who">
+      <div class="box yes-box">
+        <h3>Ye aapke liye hai agar…</h3>
+        <ul>
+          <li>Aap homemaker ho aur flexible kaam chahti ho</li>
+          <li>Aap student ho aur early skills banana chahte ho</li>
+          <li>Aap working professional ho aur side income chahte ho</li>
+          <li>Aap career break ke baad wapas aana chahti ho</li>
+          <li>Aap bilkul naye ho aur shuruaat nahi samajh aati</li>
+        </ul>
+      </div>
+      <div class="box no-box">
+        <h3>Ye aapke liye nahi agar…</h3>
+        <ul>
+          <li>Aap turant ya guaranteed income chahte ho</li>
+          <li>Aap rozana 30 minute bhi nahi de sakte</li>
+          <li>Aap kisi aur ka kaam bina seekhe karwana chahte ho</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCAM -->
+<section style="padding-top:0;">
+  <div class="wrap">
+    <span class="eyebrow">Safety</span>
+    <h2>Scam pehchanne ke 6 signs</h2>
+    <p class="sub">Ye signs dikhe to ruk jaayein. Koi bhi genuine employer kaam ke liye paisa nahi maangta.</p>
+    <div class="flags">
+      <div class="flag"><b>❌ Registration ya training fee</b>Genuine employer aapko pay karta hai, aap se paisa nahi leta.</div>
+      <div class="flag"><b>❌ Guaranteed income</b>"Roz kamao, bina skill ke" jaisi baatein ek red flag hain.</div>
+      <div class="flag"><b>❌ "Offer 10 minute mein khatam"</b>Genuine kaam ke liye sochne aur sawaal poochne ka time milta hai.</div>
+      <div class="flag"><b>❌ Sirf WhatsApp ya Telegram par interview</b>Company ki email, website aur team verify hona chahiye.</div>
+      <div class="flag"><b>❌ OTP, PIN ya card details</b>Koi bhi genuine client yeh nahi maangta.</div>
+      <div class="flag"><b>❌ Pehle paisa bhejo, extra wapas karo</b>Ye sabse common scam hai. Kabhi bhi pehle paisa wapas na karein.</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE -->
+<section id="price" style="padding-top:0;">
+  <div class="wrap center">
+    <span class="eyebrow">Abhi shuru karein</span>
+    <h2>Ek guide, ek clear plan</h2>
+  </div>
+  <div class="wrap">
+    <div class="price-wrap">
+      <div class="price-card">
+        <span class="eyebrow">Digital guide · PDF</span>
+        <div class="price">₹149</div>
+        <small>one-time, koi subscription nahi</small>
+        <ul>
+          <li>27 remote career options</li>
+          <li>4 copy-ready templates</li>
+          <li>30-din action plan</li>
+          <li>Scam checklist aur FAQ</li>
+          <li>Instant PDF download</li>
+        </ul>
+        <a href="https://topmate.io/devansh_tripathi16" class="btn">Guide kharidein · ₹149</a>
+        <p style="font-size:13px;color:#bcd3c6;margin:14px 0 0;text-align:center;">Payment ke baad download link aapke email par aayega.</p>
+      </div>
+      <div class="guarantee">
+        <div class="shield">🛡️</div>
+        <h3 style="margin-top:8px;">7 din ki refund policy</h3>
+        <p>Agar purchase ke 7 din ke andar PDF nahi milti, to email karein: <a href="mailto:devanshtripathi217@gmail.com">devanshtripathi217@gmail.com</a>. Hum request check karke jaldi jawab denge.</p>
+        <p>Ye guide koi income guarantee nahi karti. Ye skill-building aur practical steps ke liye hai.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:0;">
+  <div class="wrap">
+    <span class="eyebrow">Sawaal jawaab</span>
+    <h2>Aam sawaal</h2>
+    <div style="margin-top:20px;">
+      <details>
+        <summary>Bina experience ke shuru kar sakti/sakta hoon?</summary>
+        <p>Haan. Transcription, data cleaning, social media aur Canva jaise beginner kaam learning aur samples se shuru hote hain. Result effort aur market par depend karta hai.</p>
+      </details>
+      <details>
+        <summary>Pehla client ya job kab milega?</summary>
+        <p>Koi fixed timeline nahi hai. Kisi ko kuch hafte lagte hain, kisi ko mahine. Ye guaranteed nahi hai.</p>
+      </details>
+      <details>
+        <summary>Kitna kama sakte hain?</summary>
+        <p>Earning skill, time aur clients par depend karti hai. Guide koi income number nahi deti.</p>
+      </details>
+      <details>
+        <summary>Kya course kharidne padenge?</summary>
+        <p>Nahi. Guide mein free resources ki list hai. Kisi bhi paid course se pehle uska content aur reviews check karein.</p>
+      </details>
+      <details>
+        <summary>Job asli hai ya nahi, kaise pata chale?</summary>
+        <p>Company verify karein, kabhi bhi kaam ke liye fees na dein, aur guide ka scam checklist padhein.</p>
+      </details>
+      <details>
+        <summary>Refund milega?</summary>
+        <p>Haan. Purchase ke 7 din ke andar PDF na mile to email karein: <a href="mailto:devanshtripathi217@gmail.com">devanshtripathi217@gmail.com</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="warn">
+      <strong>Zaroori baat:</strong> Ye ek educational digital guide hai. Ye income, job ya client ki guarantee nahi deti. Platforms ki fees aur rules badal sakte hain, isliye official sites par khud verify karein. Kaam ke liye kabhi fees na dein.
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Work From Home Career Guide. Sab rights reserved.</p>
+    <p>Support: <a href="mailto:devanshtripathi217@gmail.com">devanshtripathi217@gmail.com</a></p>
+    <p>Is guide ko copy, resell ya redistribute na karein.</p>
+  </div>
+</footer>
+
+<!-- Sticky buy bar -->
+<div class="sticky" role="region" aria-label="Buy bar">
+  <div><b>₹149</b><br><span>One-time · Instant PDF</span></div>
+  <a href="https://topmate.io/devansh_tripathi16" class="btn">Guide lein</a>
+</div>
+
+<script>
+  (function () {
+    var picks = { time: null, strength: null, budget: null };
+    var groups = document.querySelectorAll('.opts');
+    groups.forEach(function (g) {
+      g.addEventListener('click', function (e) {
+        var b = e.target.closest('.opt');
+        if (!b) return;
+        var key = g.getAttribute('data-q');
+        g.querySelectorAll('.opt').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+        b.setAttribute('aria-pressed', 'true');
+        picks[key] = b.getAttribute('data-v');
+        render();
+      });
+    });
+
+    function render() {
+      var box = document.getElementById('result');
+      if (!picks.strength) {
+        box.innerHTML = '<h3>Ek jawab aur chuno, suggestion yahan dikhega.</h3><p style="color:var(--muted);margin:0;">Ye sirf ek shuruaati direction hai. Poori list guide mein hai.</p>';
+        return;
+      }
+      var map = {
+        write:    ['Content writing', 'Proofreading', 'Transcription'],
+        organise: ['Virtual assistant', 'Customer support', 'Data entry'],
+        create:   ['Canva design', 'Short-form video editing', 'UGC creator'],
+        tech:     ['Data cleaning', 'AI workflow aur automation', 'AI content support']
+      };
+      var list = map[picks.strength];
+      var tip = '';
+      if (picks.time === 'low') tip = 'Roz 30 minute se shuru karein. Ek hi skill par focus karein.';
+      else if (picks.time === 'mid') tip = 'Roz 1–2 ghante mein 30-din plan asani se chal sakta hai.';
+      else if (picks.time === 'high') tip = 'Aap teeji se 30-din plan mein aage badh sakte hain, aur sample jaldi bana sakte hain.';
+      else tip = 'Pehle ek skill chuno, phir time badhate jaayein.';
+      var budget = picks.budget === 'zero' ? 'Ye sab free tools se shuru ho sakte hain.' : (picks.budget === 'some' ? 'Kuch tools paid ho sakte hain, lekin shuruaat free se bhi ho sakti hai.' : '');
+      box.innerHTML = '<h3>Aapke liye shuruaati options</h3><ul>' +
+        list.map(function (x) { return '<li>' + x + '</li>'; }).join('') +
+        '</ul><p style="margin:12px 0 0;color:var(--muted);">' + tip + (budget ? ' ' + budget : '') + '</p>';
+    }
+  })();
+</script>
+
+</body>
+</html>
